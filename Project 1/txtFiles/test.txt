@@ -1,0 +1,8 @@
+7
+10     ab
+20     abb
+30     cc
+100000     Hel
+50     Hello
+50000     Helloo
+70     zzz
